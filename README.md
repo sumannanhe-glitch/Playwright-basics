@@ -1,2 +1,2 @@
 # Playwright-basics
-My playwright workspace
+My playwright workspace to push & pull the code
